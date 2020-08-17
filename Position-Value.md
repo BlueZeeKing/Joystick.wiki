@@ -3,3 +3,4 @@ The position value shows the angle of the smaller circle relative to the center.
 ```javascript
 console.log(joystick.pos);
 ```
+[⬅️ Back](https://github.com/BlueZeeKing/Joystick/wiki/Joystick-class)
